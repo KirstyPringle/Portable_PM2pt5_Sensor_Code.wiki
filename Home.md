@@ -7,12 +7,12 @@ Contributing authors: Dan Jarvis, Jim McQuaid, Rich Rigby, Suzanne Robinson
 
 There are two directories that contain code:
 
-1) RPi_Code
-2) Plotting_Code
+1) [[RPi_Code]]
+2) [[Plotting_Code]]
 
 ### Sensor setup
 
-[[KP TO ADD PHOTO]]
+**KP TO ADD PHOTO**
 
 1. Raspberry Pi 3+ 
 2. GPS
